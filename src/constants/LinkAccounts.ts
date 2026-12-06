@@ -36,9 +36,9 @@ export type LinkAccount = {
 export const LINK_ACCOUNTS: Readonly<Record<LinkId, LinkAccount>> = {
   github: { href: UrlConst.GITHUB, name: 'GitHub', displayName: 'taishi', handle: 'ningenMe', purpose: '開発' },
   twitter: { href: UrlConst.TWITTER, name: 'Twitter', displayName: 'taishi', handle: '@ningenMe', purpose: 'メイン。共有など雑多' },
-  bluesky: { href: UrlConst.BLUESKY, name: 'Bluesky', displayName: 'taishi', handle: '@ningenme.bsky.social', purpose: '日常' },
+  bluesky: { href: UrlConst.BLUESKY, name: 'Bluesky', displayName: 'taishi', handle: '@ningenme.bsky.social', purpose: '日常。リアルタイム呟き。' },
   devNull: { href: UrlConst.DEV_NULL, name: 'dev-null.sh', displayName: 'taishi', handle: '@ningenMe', purpose: '技術発信' },
-  mixi2: { href: UrlConst.MIXI2, name: 'mixi2', displayName: 'taishi', handle: '@ningenMe', purpose: '日常' },
+  mixi2: { href: UrlConst.MIXI2, name: 'mixi2', displayName: 'taishi', handle: '@ningenMe', purpose: '日常。料理。' },
   facebook: { href: UrlConst.FACEBOOK, name: 'Facebook', displayName: 'Furuta Taishi', handle: 'taishi.furuta.0511', purpose: '写真・日常' },
   instagram: { href: UrlConst.INSTAGRAM, name: 'Instagram', displayName: 'taishi.furuta', handle: 'taishi.furuta', purpose: '写真・日常' },
   youtrust: { href: UrlConst.YOUTRUST, name: 'YOUTRUST', displayName: 'Furuta Taishi', purpose: '技術発信・キャリア交流' },
